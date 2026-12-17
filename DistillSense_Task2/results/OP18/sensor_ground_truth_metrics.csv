@@ -1,0 +1,23 @@
+Operating_Point,Model,Sensor,Total_Anomalous_Run_Windows,Confirmed_Anomaly_Windows,TP,FN,Potential_False_Alarms,Outside_Annotation_Windows,Unflagged_Outside_Annotations,Uncertain_Windows,Recall,Annotation_Precision_Proxy,Annotation_F1_Proxy,Normal_Calibration_Windows,Normal_Calibration_Alarms,Normal_Calibration_Alarm_Rate_Percent,Outside_Annotation_Flag_Rate_Percent,Expert_Evaluation_Available
+OP18,Ridge Regression,FT703,289,77,0,77,0,0,0,212,0.0,,,73,1,1.36986301369863,,True
+OP18,Ridge Regression,FT704,289,176,0,176,0,0,0,113,0.0,,,73,1,1.36986301369863,,True
+OP18,Ridge Regression,FYI702,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,Ridge Regression,PDI701,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,Ridge Regression,PDI702,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,Ridge Regression,PY23,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,Ridge Regression,T703,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,Ridge Regression,T705,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,Ridge Regression,T709,289,46,0,46,0,0,0,243,0.0,,,73,1,1.36986301369863,,True
+OP18,Ridge Regression,T711,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,Ridge Regression,T712,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,FT703,289,77,0,77,0,0,0,212,0.0,,,73,1,1.36986301369863,,True
+OP18,LSTM,FT704,289,176,0,176,0,0,0,113,0.0,,,73,1,1.36986301369863,,True
+OP18,LSTM,FYI702,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,PDI701,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,PDI702,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,PY23,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,T703,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,T705,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,T709,289,46,27,19,0,0,0,243,0.5869565217391305,,,73,1,1.36986301369863,,True
+OP18,LSTM,T711,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False
+OP18,LSTM,T712,289,0,0,0,0,0,0,289,,,,73,1,1.36986301369863,,False

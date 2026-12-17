@@ -1,0 +1,5 @@
+Operating_Point,Model,run_id,Anomaly_ID,Event_Interval_ID,Anomaly_Class,Category,Event_Start,Event_End,Duration_Seconds,Detection_Status,First_Detection_Time,Detection_Delay_Seconds,Available_Segments,Detected_Segments,Missed_Segments,Event_Coverage_Percent
+OP22,LSTM,test_anormal_experiment_001,OP022TA001A001,OP022TA001A001_1,ConfirmedAnomaly,transient,11:27:55,11:31:50,235.0,Detected,11:28:03,8.0,8,8,0,100.0
+OP22,LSTM,test_anormal_experiment_001,OP022TA001A002,OP022TA001A002_1,ConfirmedAnomaly,transient,12:15:34,12:22:51,437.0,Detected,12:16:03,29.0,14,14,0,100.0
+OP22,LSTM,test_anormal_experiment_001,OP022TA001A003,OP022TA001A003_1,ConfirmedAnomaly,transient,12:38:51,12:46:06,435.0,Detected,12:39:03,12.0,15,15,0,100.0
+OP22,LSTM,test_anormal_experiment_001,OP022TA001A004,OP022TA001A004_1,ConfirmedAnomaly,permanent,10:24:34,12:52:49,8895.0,Detected,10:28:03,209.0,290,290,0,100.0

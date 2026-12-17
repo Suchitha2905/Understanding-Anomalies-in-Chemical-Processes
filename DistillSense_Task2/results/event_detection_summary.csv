@@ -1,0 +1,13 @@
+Operating_Point,Model,Unique_Anomaly_IDs,Total_Event_Intervals,Evaluable_Events,Detected_Events,Missed_Events,Not_Evaluable_Events,Event_Detection_Rate_Percent,Mean_Detection_Delay_Seconds,Median_Detection_Delay_Seconds,Minimum_Detection_Delay_Seconds,Maximum_Detection_Delay_Seconds
+OP10,Ridge Regression,1,1,1,1,0,0,100.0,26.0,26.0,26.0,26.0
+OP10,LSTM,1,1,1,1,0,0,100.0,26.0,26.0,26.0,26.0
+OP17,Ridge Regression,5,53,51,51,0,2,100.0,18.176470588235293,14.0,0.0,209.0
+OP17,LSTM,5,53,51,51,0,2,100.0,18.176470588235293,14.0,0.0,209.0
+OP18,Ridge Regression,4,70,66,7,59,4,10.606060606060606,51.857142857142854,44.0,11.0,134.0
+OP18,LSTM,4,70,66,66,0,4,100.0,14.545454545454545,14.0,0.0,28.0
+OP22,Ridge Regression,4,4,4,4,0,0,100.0,64.5,20.5,8.0,209.0
+OP22,LSTM,4,4,4,4,0,0,100.0,64.5,20.5,8.0,209.0
+OP29,Ridge Regression,7,10,9,9,0,1,100.0,10.555555555555555,9.0,2.0,22.0
+OP29,LSTM,7,10,9,9,0,1,100.0,10.555555555555555,9.0,2.0,22.0
+OP31,Ridge Regression,2,2,2,2,0,0,100.0,16.5,16.5,8.0,25.0
+OP31,LSTM,2,2,2,2,0,0,100.0,16.5,16.5,8.0,25.0

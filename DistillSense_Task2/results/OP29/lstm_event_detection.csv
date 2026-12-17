@@ -1,0 +1,11 @@
+Operating_Point,Model,run_id,Anomaly_ID,Event_Interval_ID,Anomaly_Class,Category,Event_Start,Event_End,Duration_Seconds,Detection_Status,First_Detection_Time,Detection_Delay_Seconds,Available_Segments,Detected_Segments,Missed_Segments,Event_Coverage_Percent
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A001,OP029TA001A001_1,ConfirmedAnomaly,transient,14:06:24,14:26:30,1206.0,Detected,14:06:30,6.0,41,41,0,100.0
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A002,OP029TA001A002_1,Anomaly,,15:25:08,15:30:54,346.0,Detected,15:25:30,22.0,11,11,0,100.0
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A002,OP029TA001A002_2,Anomaly,,15:33:44,15:39:37,353.0,Detected,15:34:00,16.0,12,12,0,100.0
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A002,OP029TA001A002_3,Anomaly,,15:40:17,15:45:45,328.0,Detected,15:40:30,13.0,11,11,0,100.0
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A002,OP029TA001A002_4,Anomaly,,15:47:58,15:52:54,296.0,Detected,15:48:00,2.0,10,10,0,100.0
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A003,OP029TA001A003_1,Anomaly,,16:00:48,16:00:58,10.0,Not evaluable,,,0,0,0,
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A004,OP029TA001A004_1,Anomaly,,14:06:21,15:05:00,3519.0,Detected,14:06:30,9.0,118,115,3,97.45762711864407
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A005,OP029TA001A005_1,Anomaly,,14:06:21,15:05:00,3519.0,Detected,14:06:30,9.0,118,115,3,97.45762711864407
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A006,OP029TA001A006_1,Anomaly,,14:06:21,15:05:00,3519.0,Detected,14:06:30,9.0,118,115,3,97.45762711864407
+OP29,LSTM,test_anormal_experiment_001,OP029TA001A007,OP029TA001A007_1,Anomaly,,14:06:21,15:05:00,3519.0,Detected,14:06:30,9.0,118,115,3,97.45762711864407

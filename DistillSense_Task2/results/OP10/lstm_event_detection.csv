@@ -1,0 +1,2 @@
+Operating_Point,Model,run_id,Anomaly_ID,Event_Interval_ID,Anomaly_Class,Category,Event_Start,Event_End,Duration_Seconds,Detection_Status,First_Detection_Time,Detection_Delay_Seconds,Available_Segments,Detected_Segments,Missed_Segments,Event_Coverage_Percent
+OP10,LSTM,test_anormal_experiment_001,OP010TA001A001,OP010TA001A001_1,ConfirmedAnomaly,transient,16:20:44,16:37:56,1032.0,Detected,16:21:10,26.0,34,34,0,100.0

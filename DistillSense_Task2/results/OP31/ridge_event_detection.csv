@@ -1,0 +1,3 @@
+Operating_Point,Model,run_id,Anomaly_ID,Event_Interval_ID,Anomaly_Class,Category,Event_Start,Event_End,Duration_Seconds,Detection_Status,First_Detection_Time,Detection_Delay_Seconds,Available_Segments,Detected_Segments,Missed_Segments,Event_Coverage_Percent
+OP31,Ridge Regression,test_anormal_experiment_001,OP031TA001A001,OP031TA001A001_1,ConfirmedAnomaly,transient,10:23:44,10:34:14,630.0,Detected,10:24:09,25.0,21,21,0,100.0
+OP31,Ridge Regression,test_anormal_experiment_001,OP031TA001A002,OP031TA001A002_1,ConfirmedAnomaly,transient,11:12:01,11:29:10,1029.0,Detected,11:12:09,8.0,35,35,0,100.0

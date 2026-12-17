@@ -1,0 +1,4 @@
+Operating_Point,run_id,Anomaly_ID,Anomaly_Class,Category,Sensors,Beginning,Ending,Issue
+OP17,test_anormal_experiment_001,OP017TA001A005,ConfirmedAnomaly,recurrent,FT703,11:20:00,10:20:37,Ending occurs before beginning
+OP17,test_anormal_experiment_001,OP017TA001A005,ConfirmedAnomaly,recurrent,FT703,11:33:10,11:30:50,Ending occurs before beginning
+OP18,test_anormal_experiment_001,OP018TA001A004,ConfirmedAnomaly,recurrent,FT703,12:51:25,12:51:15,Ending occurs before beginning

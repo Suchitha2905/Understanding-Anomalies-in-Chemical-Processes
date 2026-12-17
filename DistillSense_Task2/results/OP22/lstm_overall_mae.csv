@@ -1,0 +1,2 @@
+Operating_Point,Model,Normal_MAE,Anomalous_MAE
+OP22,LSTM,0.6194816827774048,5.13981819152832

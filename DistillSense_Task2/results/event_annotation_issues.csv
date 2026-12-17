@@ -1,0 +1,4 @@
+Operating_Point,Anomaly_ID,Beginning,Ending,Issue
+OP17,OP017TA001A005,11:20:00,10:20:37,Ending occurs before beginning
+OP17,OP017TA001A005,11:33:10,11:30:50,Ending occurs before beginning
+OP18,OP018TA001A004,12:51:25,12:51:15,Ending occurs before beginning
